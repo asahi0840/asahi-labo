@@ -136,7 +136,7 @@ footer{padding-block:28px;font-size:12px;color:var(--muted);text-align:center}
 .gate .pr{font-family:var(--serif);font-weight:700;font-size:24px;margin:0 0 26px}
 .gate .go{display:inline-block;font-weight:700;font-size:15px;border-bottom:2px solid var(--accent);padding-bottom:2px}
 @media(max-width:760px){.gate{grid-template-columns:1fr}.gate a.card{padding:30px 24px}}
-.mini{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;max-width:720px}
+.mini{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;max-width:960px}
 .mini img{width:120px;height:120px;border-radius:4px;object-fit:cover;object-position:50% 20%}
 @media(max-width:480px){.mini{grid-template-columns:84px 1fr;gap:16px}.mini img{width:84px;height:84px}}
 
